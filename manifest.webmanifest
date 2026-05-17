@@ -1,0 +1,12 @@
+{
+  "name": "Daily Roots — Wholesome meal subscription",
+  "short_name": "Daily Roots",
+  "description": "Chef-crafted, plant-forward meals tailored to your tastes.",
+  "theme_color": "#0d9488",
+  "background_color": "#ecfdf5",
+  "display": "standalone",
+  "icons": [
+    { "src": "img/favicon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "img/favicon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

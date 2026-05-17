@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Daily Roots delivers chef-crafted, plant-forward meals tailored to your tastes. A year-round subscription for busy people who still want to eat well."
+    />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d9488" />
+
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script
+      defer
+      src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+
+    <title>Daily Roots &mdash; Wholesome meals, zero guesswork</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo-link">
+        <span class="logo-text">Daily Roots</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="#how">How it works</a></li>
+          <li><a class="main-nav-link" href="#meals">Meals</a></li>
+          <li>
+            <a class="main-nav-link" href="#testimonials">Stories</a>
+          </li>
+          <li><a class="main-nav-link" href="#pricing">Pricing</a></li>
+          <li><a class="main-nav-link nav-cta" href="#cta">Try free</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn-mobile-nav" aria-label="Open menu">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-hero">
+        <div class="hero-canvas">
+          <div class="hero-visual">
+            <img
+              src="img/hero.jpg"
+              class="hero-img"
+              alt="Colorful healthy breakfast bowls and fresh ingredients on a table"
+            />
+          </div>
+          <div class="hero-panel">
+            <p class="hero-kicker">Year-round · chef-crafted · you-shaped</p>
+            <h1 class="heading-primary heading-primary--hero">
+              Wholesome meals at your door, every day of the year
+            </h1>
+            <p class="hero-description">
+              Daily Roots plans your week around seasonal produce and the foods
+              you actually enjoy—so you can skip the meal math and still eat
+              thoughtfully.
+            </p>
+            <div class="hero-actions">
+              <a href="#cta" class="btn btn--full">Start your plan</a>
+              <a href="#how" class="btn btn--outline">How it works</a>
+            </div>
+            <div class="delivered-meals">
+              <div class="delivered-imgs">
+                <img src="img/customers/customer-1.jpg" alt="" />
+                <img src="img/customers/customer-2.jpg" alt="" />
+                <img src="img/customers/customer-3.jpg" alt="" />
+                <img src="img/customers/customer-4.jpg" alt="" />
+                <img src="img/customers/customer-5.jpg" alt="" />
+                <img src="img/customers/customer-6.jpg" alt="" />
+              </div>
+              <p class="delivered-text">
+                <span>180,000+</span> meals out the door last year
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-featured" aria-label="Press">
+        <div class="featured-rail">
+          <span class="featured-label">Mentioned in</span>
+          <div class="featured-names">
+            <span>Root &amp; Stem Journal</span>
+            <span class="featured-dot" aria-hidden="true"></span>
+            <span>Urban Harvest Mag</span>
+            <span class="featured-dot" aria-hidden="true"></span>
+            <span>Fresh Fork Weekly</span>
+            <span class="featured-dot" aria-hidden="true"></span>
+            <span>Green Table Review</span>
+            <span class="featured-dot" aria-hidden="true"></span>
+            <span>Plate &amp; Planet</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-how" id="how">
+        <div class="container how-intro">
+          <span class="subheading">How it works</span>
+          <h2 class="heading-secondary heading-secondary--tight">
+            From pantry to plate in three calm steps
+          </h2>
+        </div>
+
+        <ol class="steps-track">
+          <li class="step-card">
+            <div class="step-card__index" aria-hidden="true">01</div>
+            <div class="step-card__body">
+              <h3 class="heading-tertiary heading-tertiary--step">
+                Tell us what you like (and what not)
+              </h3>
+              <p class="step-description">
+                Share your likes, dislikes, and dietary boundaries once. Our
+                planner assembles a weekly menu around seasonal ingredients and
+                the macros you care about—whether you are vegan, gluten-free,
+                or just picky.
+              </p>
+            </div>
+            <div class="step-card__shot">
+              <img
+                src="img/app/app-screen-1.avif"
+                alt="Smartphone showing a meal planning app interface"
+              />
+            </div>
+          </li>
+          <li class="step-card step-card--flip">
+            <div class="step-card__index" aria-hidden="true">02</div>
+            <div class="step-card__body">
+              <h3 class="heading-tertiary heading-tertiary--step">
+                Approve your weekly meal plan
+              </h3>
+              <p class="step-description">
+                Every Sunday, review your lineup in the app. Swap a dish, tweak
+                a portion, or drop in a family recipe—your week updates before
+                we shop or cook.
+              </p>
+            </div>
+            <div class="step-card__shot">
+              <img
+                src="img/app/app-screen-2.avif"
+                alt="Second view of the meal planning app on a phone"
+              />
+            </div>
+          </li>
+          <li class="step-card">
+            <div class="step-card__index" aria-hidden="true">03</div>
+            <div class="step-card__body">
+              <h3 class="heading-tertiary heading-tertiary--step">
+                Receive meals on your schedule
+              </h3>
+              <p class="step-description">
+                Local kitchen partners prep your meals daily. Choose a delivery
+                window that fits your commute—or hold a day when life gets
+                hectic.
+              </p>
+            </div>
+            <div class="step-card__shot">
+              <img
+                src="img/app/app-screen-3.avif"
+                alt="Smartphone showing delivery tracking for meals"
+              />
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section-meals" id="meals">
+        <div class="container section-head">
+          <span class="subheading">Meals</span>
+          <h2 class="heading-secondary heading-secondary--tight">
+            4,200+ chef-tested recipes, narrowed to your table
+          </h2>
+        </div>
+
+        <div class="container meals-bento">
+          <article class="meal meal--tall">
+            <img
+              src="img/meals/meal-1.jpg"
+              class="meal-img"
+              alt="Steamed vegetable dumplings in a bamboo basket"
+            />
+            <div class="meal-content">
+              <div class="meal-tags">
+                <span class="tag tag--vegetarian">Vegetarian</span>
+              </div>
+              <p class="meal-title">Garden herb dumplings</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="flame-outline"></ion-icon>
+                  <span><strong>650</strong> calories</span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon
+                    class="meal-icon"
+                    name="restaurant-outline"
+                  ></ion-icon>
+                  <span>NutriScore &reg; <strong>74</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+                  <span><strong>4.9</strong> rating (537)</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="meal meal--wide">
+            <img
+              src="img/meals/meal-2.jpg"
+              class="meal-img"
+              alt="Colorful salad bowl with avocado and fresh vegetables"
+            />
+            <div class="meal-content meal-content--compact">
+              <div class="meal-tags">
+                <span class="tag tag--vegan">Vegan</span>
+                <span class="tag tag--paleo">Paleo</span>
+              </div>
+              <p class="meal-title">Rainbow harvest bowl</p>
+              <ul class="meal-attributes meal-attributes--row">
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="flame-outline"></ion-icon>
+                  <span><strong>400</strong> kcal</span>
+                </li>
+                <li class="meal-attribute">
+                  <ion-icon class="meal-icon" name="star-outline"></ion-icon>
+                  <span><strong>4.8</strong> (441)</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <aside class="diets diets--panel">
+            <h3 class="heading-tertiary heading-tertiary--diets">
+              Works with your diet
+            </h3>
+            <ul class="list list--chips">
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Vegetarian</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Vegan</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Pescatarian</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Gluten-free</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Lactose-free</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Keto</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Paleo</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Low FODMAP</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Kid-friendly</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="container all-recipes">
+          <a href="#" class="all-recipes__link"
+            >Browse the full recipe index &rarr;</a
+          >
+        </div>
+      </section>
+
+      <section class="section-testimonials" id="testimonials">
+        <div class="testimonials-band testimonials-band--lead">
+          <div class="container">
+            <span class="subheading subheading--on-dark">Stories</span>
+            <h2 class="heading-secondary heading-secondary--light">
+              People who stopped negotiating with their weeknights
+            </h2>
+            <div class="testimonial-deck">
+              <figure class="testimonial-card">
+                <img
+                  class="testimonial-card__img"
+                  alt=""
+                  src="img/customers/marcus-chen.jpg"
+                />
+                <blockquote class="testimonial-card__quote">
+                  Balanced plates, real flavor, and I never have to stare at a
+                  grocery list after work. It still feels a little like magic.
+                </blockquote>
+                <figcaption class="testimonial-card__name">
+                  Marcus Chen
+                </figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img
+                  class="testimonial-card__img"
+                  alt=""
+                  src="img/customers/priya-nair.jpg"
+                />
+                <blockquote class="testimonial-card__quote">
+                  The suggestions match how I actually eat—spicy, veggie-heavy,
+                  and quick. I have not fallen back on takeout in months.
+                </blockquote>
+                <figcaption class="testimonial-card__name">Priya Nair</figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img
+                  class="testimonial-card__img"
+                  alt=""
+                  src="img/customers/james-okonkwo.jpg"
+                />
+                <blockquote class="testimonial-card__quote">
+                  I launched a studio this year and needed fuel without the
+                  friction. Daily Roots is the one subscription I will not
+                  cancel.
+                </blockquote>
+                <figcaption class="testimonial-card__name">
+                  James Okonkwo
+                </figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img
+                  class="testimonial-card__img"
+                  alt=""
+                  src="img/customers/elena-varga.jpg"
+                />
+                <blockquote class="testimonial-card__quote">
+                  We feed four people with different needs. Everyone gets
+                  something they like, and the packaging stays mostly
+                  plastic-free.
+                </blockquote>
+                <figcaption class="testimonial-card__name">
+                  Elena Varga
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-section">
+          <div class="container gallery-section__inner">
+            <header class="gallery-section__head">
+              <h3 class="gallery-section__title">This week on the menu</h3>
+              <p class="gallery-section__lede">
+                Four plates members are loving—nothing extra, just the food.
+              </p>
+            </header>
+            <div class="gallery-grid" role="list">
+              <figure class="gallery-cell" role="listitem">
+                <img src="img/gallery/gallery-1.jpg" alt="Fresh prepared dish" />
+              </figure>
+              <figure class="gallery-cell" role="listitem">
+                <img src="img/gallery/gallery-2.jpg" alt="Colorful meal" />
+              </figure>
+              <figure class="gallery-cell" role="listitem">
+                <img src="img/gallery/gallery-4.jpg" alt="Healthy plate" />
+              </figure>
+              <figure class="gallery-cell" role="listitem">
+                <img src="img/gallery/gallery-7.jpg" alt="Bright salad" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pricing" id="pricing">
+        <div class="container section-head">
+          <span class="subheading">Pricing</span>
+          <h2 class="heading-secondary heading-secondary--tight">
+            Eating well without breaking the bank
+          </h2>
+        </div>
+
+        <div class="container feature-grid">
+          <div class="feature-tile">
+            <ion-icon class="feature-tile__icon" name="infinite-outline"></ion-icon>
+            <p class="feature-tile__title">365 coverage</p>
+            <p class="feature-tile__text">
+              Subscriptions run every day of the year, holidays included.
+            </p>
+          </div>
+          <div class="feature-tile">
+            <ion-icon class="feature-tile__icon" name="nutrition-outline"></ion-icon>
+            <p class="feature-tile__title">Local &amp; organic</p>
+            <p class="feature-tile__text">
+              Kitchen partners source fresh, local, organic ingredients first.
+            </p>
+          </div>
+          <div class="feature-tile">
+            <ion-icon class="feature-tile__icon" name="leaf-outline"></ion-icon>
+            <p class="feature-tile__title">Low-waste packs</p>
+            <p class="feature-tile__text">
+              Reusable and returnable containers wherever we can operate.
+            </p>
+          </div>
+          <div class="feature-tile">
+            <ion-icon class="feature-tile__icon" name="pause-outline"></ion-icon>
+            <p class="feature-tile__title">Pause anytime</p>
+            <p class="feature-tile__text">
+              Traveling? Pause and get refunded for the days you skip.
+            </p>
+          </div>
+        </div>
+
+        <div class="container plan-details plan-details--top">
+          <p>
+            Prices include tax. Cancel whenever. Every tier includes the perks
+            above.
+          </p>
+        </div>
+
+        <div class="container pricing-deck">
+          <div class="pricing-card pricing-card--outline">
+            <header class="pricing-card__head">
+              <p class="pricing-card__label">Starter</p>
+              <p class="pricing-card__price"><span>$</span>399</p>
+              <p class="pricing-card__note">per month · about $13 per meal</p>
+            </header>
+            <ul class="list pricing-card__list">
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>1 meal per day</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Order 11am&ndash;9pm</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Free delivery</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--block">Start your plan</a>
+          </div>
+
+          <div class="pricing-card pricing-card--featured">
+            <p class="pricing-card__ribbon">Most popular</p>
+            <header class="pricing-card__head">
+              <p class="pricing-card__label">Complete</p>
+              <p class="pricing-card__price"><span>$</span>649</p>
+              <p class="pricing-card__note">per month · about $11 per meal</p>
+            </header>
+            <ul class="list pricing-card__list">
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span><strong>2 meals</strong> per day</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Order <strong>24/7</strong></span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>Free delivery</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
+                <span>New recipes first</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--full btn--block">Start your plan</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cta" id="cta">
+        <div class="cta-hero" role="img" aria-label="Person enjoying a fresh meal"></div>
+        <div class="cta-sheet">
+          <div class="container cta-sheet__inner">
+            <div class="cta-copy">
+              <h2 class="heading-secondary heading-secondary--cta">
+                Your first box is on us
+              </h2>
+              <p class="cta-lead">
+                Try a full day of Daily Roots—chef-made, nutrition-forward, ready
+                when you are. Cancel or pause anytime; the first delivery is
+                complimentary.
+              </p>
+            </div>
+            <form class="cta-form" name="sign-up" netlify>
+              <div class="cta-form__field">
+                <label for="full-name">Full name</label>
+                <input
+                  id="full-name"
+                  type="text"
+                  placeholder="Alex Rivera"
+                  name="full-name"
+                  required
+                />
+              </div>
+              <div class="cta-form__field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  name="email"
+                  required
+                />
+              </div>
+              <div class="cta-form__field cta-form__field--full">
+                <label for="select-where">How did you find us?</label>
+                <select id="select-where" name="select-where" required>
+                  <option value="">Choose one</option>
+                  <option value="friends">Friends or family</option>
+                  <option value="youtube">YouTube</option>
+                  <option value="podcast">Podcast</option>
+                  <option value="ad">Social ad</option>
+                  <option value="others">Other</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn--form btn--form-wide">
+                Claim free day
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-crest">
+        <div class="container footer-crest__inner">
+          <span class="footer-crest__mark">Daily Roots</span>
+          <p class="footer-crest__tagline">
+            Less logistics. More room at the table.
+          </p>
+        </div>
+      </div>
+      <div class="container footer-grid">
+        <div class="footer-block footer-block--brand">
+          <a href="#" class="logo-link footer-logo-link">
+            <span class="logo-text">Daily Roots</span>
+          </a>
+          <ul class="social-links">
+            <li>
+              <a class="footer-link" href="#" aria-label="Instagram"
+                ><ion-icon class="social-icon" name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#" aria-label="Facebook"
+                ><ion-icon class="social-icon" name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#" aria-label="X"
+                ><ion-icon class="social-icon" name="logo-twitter"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-block">
+          <p class="footer-heading">Contact</p>
+          <address class="contacts">
+            <p class="address">
+              414 Moss St., Portland, OR 97209
+            </p>
+            <p>
+              <a class="footer-link" href="tel:503-555-0142">503-555-0142</a><br />
+              <a class="footer-link" href="mailto:hello@dailyroots.co"
+                >hello@dailyroots.co</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <nav class="footer-block" aria-label="Account">
+          <p class="footer-heading">Account</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Create account</a></li>
+            <li><a class="footer-link" href="#">Sign in</a></li>
+            <li><a class="footer-link" href="#">iOS app</a></li>
+            <li><a class="footer-link" href="#">Android app</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-block" aria-label="Company">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">About</a></li>
+            <li><a class="footer-link" href="#">For teams</a></li>
+            <li><a class="footer-link" href="#">Kitchen partners</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-block" aria-label="Resources">
+          <p class="footer-heading">Resources</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Recipe index</a></li>
+            <li><a class="footer-link" href="#">Help center</a></li>
+            <li><a class="footer-link" href="#">Privacy &amp; terms</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bar">
+        <div class="container footer-bar__inner">
+          <p class="copyright">
+            &copy; <span class="year">2027</span> Daily Roots, LLC
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
